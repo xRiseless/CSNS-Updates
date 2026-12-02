@@ -1,6 +1,6 @@
 # CSN Standalone Updates
 
-## EN
+## EN:
 
 Update repository for **Counter-Strike Nexon Standalone**.
 
@@ -12,7 +12,7 @@ Releases marked **Pre-release** are intended for testing.
 
 This repository contains update packages only. The project's source code is not published here.
 
-## RU
+## RU:
 
 Репозиторий обновлений **Counter-Strike Nexon Standalone**.
 
